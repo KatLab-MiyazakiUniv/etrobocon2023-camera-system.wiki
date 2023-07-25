@@ -39,6 +39,14 @@ Setupでのオプションは、以下以外はdefaultでOK。詳しくは[こ�
 ```
 > $env:Path += ";C:\Program Files\Git\bin"
 ```
+## strobocon2023-camera-systemをクローンする
+以下を実行。
+```
+> git clone https://github.com/KatLab-MiyazakiUniv/etrobocon2023-camera-system.git
+```
 
-
-以下、近日公開。  
+## poetryで環境を構築する
+## 以下のコマンドで、設定されている環境にそろえる。
+```
+> poetry install
+```
