@@ -46,7 +46,7 @@ Setupでのオプションは、以下以外はdefaultでOK。詳しくは[こ�
 ```
 
 ## Poetryで環境を構築する
-## 以下のコマンドで、設定されている環境にそろえる。
+以下のコマンドで、設定されている環境にそろえる。
 ```
 > cd .\etrobocon2023-camera-system\
 > poetry install
