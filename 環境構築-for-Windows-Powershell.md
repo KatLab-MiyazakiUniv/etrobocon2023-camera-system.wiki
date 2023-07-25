@@ -9,5 +9,36 @@
 > py --version
 Python 3.10.9
 ```
+## Poetryのインストール
+以下のコマンドでPoetryをインストールする。
+```
+> (Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -
+```
+以下を実行して環境変数の更新を行う。  
+※先頭の`$`も必要です。
+```
+> $env:Path += ";$HOME\.poetry\bin"
+```
+以下で入っているかの確認。
+```
+> poetry --version
+Poetry (version 1.5.1)
+```
+## Gitのインストール
+[ここ](https://git-scm.com/download/win)からGitをインストールする。
+
+Setupでのオプションは、以下以外はdefaultでOK。詳しくは[ここ](https://sukkiri.jp/technologies/devtools/git/git_win.html)を参照。  
+以下では、多人数で使用する場合の設定ができるので、`Checkout as-is, commit Unix line endings`を選択。  
+![image](https://github.com/KatLab-MiyazakiUniv/etrobocon2023-camera-system/assets/96767490/9d57bbe8-3eb1-4bdf-85be-a6824042eac1)
+以下では、PowerShellを使うので`use Windows' default console window`を選択。  
+※画像と違うので注意  
+![image](https://github.com/KatLab-MiyazakiUniv/etrobocon2023-camera-system/assets/96767490/7df77a3b-d371-439b-8acb-26ad34318624)
+
+以下で環境変数の更新を行う。 
+※先頭の`$`も必要です。   
+```
+> $env:Path += ";C:\Program Files\Git\bin"
+```
+
 
 以下、近日公開。  
