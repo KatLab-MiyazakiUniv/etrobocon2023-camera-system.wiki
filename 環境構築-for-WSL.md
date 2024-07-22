@@ -1,30 +1,12 @@
 # pyenvを使用してpython3.10の環境を構築する
 
-## 環境設定の追加
-以下のコマンドで```.bashrc```を開く。
-```
-$ vi ~/.bashrc
-```
-`i`で入力モードに切り替え、以下を記述する。
-```
-export PYENV_ROOT="$HOME/.pyenv"
-export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init --path)"
-```
-`Esc`,`:wq`で書き込み保存
-
-ターミナルを再起動するか、以下のコマンドを実行して設定を反映
-```
-$ source ~/.bashrc
-```
-
 ## 必要なパッケージのインストール
 ```
 $ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+xz-utils tk-dev libffi-dev liblzma-dev python3-openssl
 ```
-※`python-openssl`が見つからない場合、`python3-openssl`を試してください。
+
 ## pyenvのインストール
 ```
 $ curl https://pyenv.run | bash
@@ -48,6 +30,23 @@ $ pyenv install 3.10.0
 グローバルなデフォルトバージョンを設定(Python 3.10に切り替え)
 ```
 $ pyenv global 3.10.0
+```
+## 環境設定の追加
+以下のコマンドで```.bashrc```を開く。
+```
+$ vi ~/.bashrc
+```
+`i`で入力モードに切り替え、以下を記述する。
+```
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init --path)"
+```
+`Esc`,`:wq`で書き込み保存
+
+ターミナルを再起動するか、以下のコマンドを実行して設定を反映
+```
+$ source ~/.bashrc
 ```
 
 ## インストールが成功したか確認
